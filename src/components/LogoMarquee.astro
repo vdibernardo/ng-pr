@@ -7,18 +7,22 @@ import logos from "../data/logos.json";
   class="flex flex-col gap-4 items-center justify-center py-16 border-b border-purple-300 px-4 sm:px-14 bg-amber-50"
 >
   <p class="text-center text-xl/8 font-light max-w-154 mx-2">
-    A decade of invaluable agency experience has given me the opportunity
-    to collaborate with brands like:
+    Current roster includes trailblazing CPG brands such as:
   </p>
   <div
-    class="grid grid-cols-2 sm:flex sm:flex-row sm:flex-wrap gap-12 gap-y-8 justify-center items-center my-8 max-w-260 px-10 sm:px-10"
+    class="grid grid-cols-2 sm:grid-cols-3 gap-x-10 gap-y-6 justify-items-center items-center my-4 max-w-3xl mx-auto px-6"
   >
-    {logos.map((logo) => (
-      <img
-        class="h-12 md:h-16"
-        src={logo.image}
-        alt={`${logo.name} Logo`}
-      />
-    ))}
+    {
+      logos.map((logo) => (
+        <img
+          class:list={[
+            "max-h-12 md:max-h-14 max-w-36 md:max-w-48 w-auto object-contain",
+            logo.class,
+          ]}
+          src={logo.image}
+          alt={`${logo.name} Logo`}
+        />
+      ))
+    }
   </div>
 </div>
