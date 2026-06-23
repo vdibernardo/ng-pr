@@ -1,0 +1,35 @@
+---
+import { Image } from "astro:assets";
+import fishImage from "../assets/FISH.png";
+import jamImage from "../assets/JAM.png";
+---
+
+<div
+  id="about"
+  class="relative overflow-x-clip flex flex-col items-center justify-center py-20 px-4 sm:px-14 gap-12"
+>
+  <Image src={fishImage} width={560} format="webp" loading="lazy" decoding="async" class="hidden lg:block absolute pointer-events-none top-8 -right-[25px] h-72 w-auto" alt="" />
+  <Image src={jamImage} width={660} format="webp" loading="lazy" decoding="async" class="hidden lg:block absolute pointer-events-none -bottom-52 -left-[35px] h-90 w-auto" alt="" />
+  <h2 class="text-center text-orange-600 text-4xl/12 lg:text-5xl/15 xl:text-5xl/17">ABOUT</h2>
+
+  <div class="flex flex-col gap-6 text-center text-xl/8 font-light max-w-3xl mx-2">
+    <p>
+      With a decade of experience spanning premier hospitality to cutting-edge
+      CPG, my work is dedicated to elevating the most exciting food and beverage
+      brands on the market today.
+    </p>
+    <p>
+      Having cut my teeth representing hospitality giants like Marriott
+      International, I eventually pivoted to F&B CPG and never looked back.
+      Today, I work with a select roster of category-defining brands focusing on
+      high-impact product launches and sustained, evergreen PR strategies.
+    </p>
+    <p>
+      I pride myself on identifying brands with a unique point of view and
+      getting them in front of the right people at the right time. My ideal
+      partners are brands that know the secret to winning the modern grocery
+      aisle: that striking, thoughtful packaging is just as essential as
+      impeccable product quality.
+    </p>
+  </div>
+</div>
